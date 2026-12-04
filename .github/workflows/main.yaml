@@ -33,5 +33,4 @@ jobs:
           python -m compileall -q src app.py
 
       - name: Run Pytest
-        run: |
-          python -m pytest -v
+        run: python -m pytest -v
