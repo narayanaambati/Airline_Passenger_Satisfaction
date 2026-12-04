@@ -34,3 +34,7 @@ jobs:
 
       - name: Run Pytest
         run: python -m pytest -v
+
+      - name: Build Docker Image
+        run: |
+          docker build -t airline-passenger-satisfaction:latest .
