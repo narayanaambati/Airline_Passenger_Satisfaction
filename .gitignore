@@ -1,0 +1,16 @@
+# Python environment
+myenv/
+venv/
+__pycache__/
+*.pyc
+
+# MLflow database
+mlflow.db
+
+# Generated model artifacts (DVC will track these later)
+models/*.pkl
+models/*.joblib
+
+# Temporary files
+.DS_Store
+*.log
