@@ -1,0 +1,19 @@
+{
+    "overall_status": "DRIFT_DETECTED",
+    "features_checked": 2,
+    "features_with_drift": 1,
+    "results": [
+        {
+            "feature": "Age",
+            "ks_statistic": 1.0,
+            "p_value": 0.00015540015540015537,
+            "drift_detected": true
+        },
+        {
+            "feature": "Flight_Distance",
+            "ks_statistic": 0.0,
+            "p_value": 1.0,
+            "drift_detected": false
+        }
+    ]
+}

@@ -1,0 +1,7 @@
+myenv/
+.git/
+.dvc/cache/
+__pycache__/
+*.pyc
+mlflow.db
+.pytest_cache/
